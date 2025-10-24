@@ -1,0 +1,8 @@
+## Interface: 11200
+## Title: BattleStat
+## Notes: Displays combat table statistics for your melee attacks
+## Author: MarcelineVQ, Torio
+## Version: 2.0
+## SavedVariables: BattleStatDB
+
+BattleStat.lua
